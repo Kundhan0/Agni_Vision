@@ -1,0 +1,20 @@
+{
+  "CAM_001": {
+    "floor_id": "BLDG_A_F1",
+    "calibrated": true,
+    "num_reference_points": 5,
+    "reprojection_error_px": 3.3129,
+    "reprojection_error_meters": 0.1656,
+    "calibration_confidence": 0.751,
+    "condition_number": 6491.48
+  },
+  "CAM_002": {
+    "floor_id": "BLDG_A_F1",
+    "calibrated": true,
+    "num_reference_points": 5,
+    "reprojection_error_px": 6.1696,
+    "reprojection_error_meters": 0.3085,
+    "calibration_confidence": 0.618,
+    "condition_number": 166496.62
+  }
+}

@@ -1,0 +1,58 @@
+# Agni Map — Phase 5 Spatial Blueprint Zones (Blueprint Pixel Coordinates on BLDG_A_F1: 1200x800)
+spatial_zones:
+  - zone_id: "ZONE_MACHINERY_BAY"
+    name: "Machinery Bay"
+    floor_id: "BLDG_A_F1"
+    zone_type: "machinery_zone"
+    restricted: false
+    max_occupancy: 4
+    polygon_px: [[60, 60], [420, 60], [420, 340], [60, 340]]
+
+  - zone_id: "ZONE_CHEMICAL_STORAGE"
+    name: "Chemical & Container Storage"
+    floor_id: "BLDG_A_F1"
+    zone_type: "storage_area"
+    restricted: false
+    max_occupancy: 3
+    polygon_px: [[440, 60], [760, 60], [760, 340], [440, 340]]
+
+  - zone_id: "ZONE_FURNACE_RESTRICTED"
+    name: "Furnace High-Temp Restricted Zone"
+    floor_id: "BLDG_A_F1"
+    zone_type: "restricted_zone"
+    restricted: true
+    max_occupancy: 1
+    polygon_px: [[780, 60], [1140, 60], [1140, 340], [780, 340]]
+
+  - zone_id: "ZONE_FORKLIFT_AISLE"
+    name: "Forklift & Logistics Route"
+    floor_id: "BLDG_A_F1"
+    zone_type: "forklift_route"
+    restricted: false
+    max_occupancy: 3
+    polygon_px: [[60, 360], [760, 360], [760, 540], [60, 540]]
+
+  - zone_id: "ZONE_ELECTRICAL_ROOM"
+    name: "High-Voltage Electrical Room"
+    floor_id: "BLDG_A_F1"
+    zone_type: "electrical_room"
+    restricted: true
+    max_occupancy: 1
+    polygon_px: [[780, 360], [1140, 360], [1140, 540], [780, 540]]
+
+  - zone_id: "ZONE_WORKER_WALKWAY"
+    name: "Pedestrian Worker Walkway"
+    floor_id: "BLDG_A_F1"
+    zone_type: "worker_movement_area"
+    restricted: false
+    pedestrian_only: true
+    max_occupancy: 10
+    polygon_px: [[60, 560], [920, 560], [920, 740], [60, 740]]
+
+  - zone_id: "ZONE_EMERGENCY_EXIT"
+    name: "Emergency Exit & Assembly Point"
+    floor_id: "BLDG_A_F1"
+    zone_type: "emergency_exit"
+    restricted: false
+    max_occupancy: 20
+    polygon_px: [[940, 560], [1140, 560], [1140, 740], [940, 740]]

@@ -1,0 +1,24 @@
+# Agni Map Phase 2 — Reproducible Training Configuration
+model:
+  architecture: "yolo11s"
+  pretrained_weights: "yolo11s.pt"
+
+training:
+  imgsz: 640
+  batch: 16
+  epochs: 18
+  patience: 6
+  optimizer: "auto"
+  lr0: 0.01
+  lrf: 0.01
+  seed: 42
+  workers: 4
+  amp: true
+  deterministic: true
+  # mosaic=0.0 preserves single-source per image so source_annotated_classes mask is exact
+  mosaic: 0.0
+  mixup: 0.0
+
+evaluation:
+  conf: 0.25
+  iou: 0.50

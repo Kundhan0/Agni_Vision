@@ -1,0 +1,24 @@
+# Agni Map — Restricted Zones & Proximity Monitoring Configuration
+zones:
+  - zone_id: "FURNACE_ROOM"
+    name: "Furnace High-Temp Restricted Zone"
+    camera_id: "CAM01"
+    restricted: true
+    max_occupancy: 2
+    authorized_tokens: []
+    # Normalized [0..1] polygon coordinates
+    polygon:
+      - [0.55, 0.25]
+      - [0.95, 0.25]
+      - [0.95, 0.90]
+      - [0.55, 0.90]
+
+proximity:
+  # Pixel-space proximity threshold (camera calibration required for physical meters)
+  calibrated_meters_per_pixel: null
+  danger_pixel_distance: 110.0
+  warning_pixel_distance: 180.0
+  hazard_classes:
+    - forklift
+    - industrial_vehicle
+    - machinery

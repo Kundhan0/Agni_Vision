@@ -1,0 +1,38 @@
+# Agni Map — Phase 4 Activity & Safety Event Configuration
+pose:
+  weights_path: "model_weights/pose/yolo11n-pose.pt"
+  confidence_threshold: 0.35
+  imgsz: 640
+  device: "auto"  # auto | cuda:0 | cpu
+  min_keypoint_conf: 0.30
+
+temporal:
+  window_frames: 15
+  min_frames_for_decision: 6
+  smoothing_window: 5
+  confidence_threshold: 0.60
+
+thresholds:
+  walking_speed_px: 2.5
+  running_speed_px: 15.0
+  stationary_duration_sec: 15.0
+  bending_torso_angle_deg: 38.0
+  falling_aspect_ratio: 1.30
+  falling_vertical_drop_px: 25.0
+  sitting_hip_knee_ratio: 0.15
+  machinery_proximity_px: 140.0
+  carrying_iou_overlap: 0.15
+
+safety_events:
+  cooldown_sec: 6.0
+  machinery_classes:
+    - machinery
+    - forklift
+    - industrial_vehicle
+  carryable_classes:
+    - industrial_vehicle
+    - machinery
+    - forklift
+  evidence_dir: "logs/phase4_evidence"
+  evidence_retention_hours: 72
+  evidence_access_role: "safety_supervisor"

@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Environment & Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Runtime Storage, Logs & Temporary Outputs
+logs/
+storage/logs/
+storage/evidence/
+storage/snapshots/
+runs/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Training-Only / Base Downloaded Checkpoints
+# (Preserve production weights/phase1_best.pt, weights/phase2_best.pt, model_weights/pose/yolo11n-pose.pt)
+weights/*_last.pt
+yolo11n.pt
+yolo11s.pt
+model_weights/detection/
+model_weights/ppe/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

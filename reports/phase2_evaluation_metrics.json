@@ -1,0 +1,236 @@
+{
+  "overall_test_metrics": {
+    "mAP50": 0.6001,
+    "mAP50_95": 0.4151,
+    "precision": 0.5721,
+    "recall": 0.6006
+  },
+  "per_class_metrics": {
+    "person": {
+      "precision": 0.4046,
+      "recall": 0.4499,
+      "f1": 0.426,
+      "mAP50": 0.4041,
+      "mAP50_95": 0.2706
+    },
+    "hardhat": {
+      "precision": 0.9228,
+      "recall": 0.6782,
+      "f1": 0.7818,
+      "mAP50": 0.8897,
+      "mAP50_95": 0.521
+    },
+    "no_hardhat": {
+      "precision": 0.8009,
+      "recall": 0.741,
+      "f1": 0.7698,
+      "mAP50": 0.8071,
+      "mAP50_95": 0.5333
+    },
+    "safety_vest": {
+      "precision": 0.7844,
+      "recall": 0.8768,
+      "f1": 0.828,
+      "mAP50": 0.8902,
+      "mAP50_95": 0.6737
+    },
+    "no_safety_vest": {
+      "precision": 0.1234,
+      "recall": 0.2947,
+      "f1": 0.174,
+      "mAP50": 0.1278,
+      "mAP50_95": 0.0743
+    },
+    "safety_gloves": {
+      "precision": 0.8301,
+      "recall": 0.6037,
+      "f1": 0.699,
+      "mAP50": 0.7134,
+      "mAP50_95": 0.5701
+    },
+    "safety_boots": {
+      "precision": 0.9166,
+      "recall": 0.4042,
+      "f1": 0.561,
+      "mAP50": 0.6576,
+      "mAP50_95": 0.3649
+    },
+    "forklift": {
+      "precision": 0.2381,
+      "recall": 0.6912,
+      "f1": 0.3542,
+      "mAP50": 0.3884,
+      "mAP50_95": 0.2909
+    },
+    "industrial_vehicle": {
+      "precision": 0.3123,
+      "recall": 0.6667,
+      "f1": 0.4253,
+      "mAP50": 0.5748,
+      "mAP50_95": 0.4735
+    },
+    "machinery": {
+      "precision": 0.3875,
+      "recall": 0.6,
+      "f1": 0.4709,
+      "mAP50": 0.5475,
+      "mAP50_95": 0.3789
+    }
+  },
+  "per_source_test_metrics": {
+    "coco_val2017_person": {
+      "annotated_classes": [
+        "person"
+      ],
+      "mAP50": 0.6146,
+      "mAP50_95": 0.3909,
+      "precision": 0.7065,
+      "recall": 0.5347
+    },
+    "hf_construction_safety": {
+      "annotated_classes": [
+        "person",
+        "hardhat",
+        "no_hardhat",
+        "safety_vest",
+        "no_safety_vest",
+        "safety_gloves",
+        "safety_boots",
+        "industrial_vehicle",
+        "machinery"
+      ],
+      "mAP50": 0.4531,
+      "mAP50_95": 0.2661,
+      "precision": 0.5235,
+      "recall": 0.5109
+    },
+    "hf_forklift_detection": {
+      "annotated_classes": [
+        "person",
+        "forklift"
+      ],
+      "mAP50": 0.8116,
+      "mAP50_95": 0.5531,
+      "precision": 0.7454,
+      "recall": 0.7757
+    },
+    "hf_hard_hat_detection": {
+      "annotated_classes": [
+        "hardhat",
+        "no_hardhat"
+      ],
+      "mAP50": 0.9057,
+      "mAP50_95": 0.5554,
+      "precision": 0.876,
+      "recall": 0.8641
+    },
+    "hf_industrial_static_cameras": {
+      "annotated_classes": [
+        "person"
+      ],
+      "mAP50": 0.9425,
+      "mAP50_95": 0.563,
+      "precision": 0.9628,
+      "recall": 0.8774
+    },
+    "hf_ppe_detection_51ddhesh": {
+      "annotated_classes": [
+        "hardhat",
+        "safety_vest",
+        "safety_gloves",
+        "safety_boots"
+      ],
+      "mAP50": 0.8349,
+      "mAP50_95": 0.6054,
+      "precision": 0.8423,
+      "recall": 0.7605
+    },
+    "libreyolo_construction_safety": {
+      "annotated_classes": [
+        "person",
+        "hardhat",
+        "no_hardhat",
+        "safety_vest",
+        "no_safety_vest"
+      ],
+      "mAP50": 0.7191,
+      "mAP50_95": 0.4036,
+      "precision": 0.6095,
+      "recall": 0.7947
+    }
+  },
+  "phase2_vs_phase1_comparison": {
+    "person": {
+      "phase1_mAP50": 0.6281,
+      "phase2_mAP50": 0.4041,
+      "delta_mAP50": -0.224,
+      "phase1_recall": 0.5184,
+      "phase2_recall": 0.4499,
+      "delta_recall": -0.0685
+    },
+    "forklift": {
+      "phase1_mAP50": 0.861,
+      "phase2_mAP50": 0.3884,
+      "delta_mAP50": -0.4726,
+      "phase1_recall": 0.8,
+      "phase2_recall": 0.6912,
+      "delta_recall": -0.1088
+    },
+    "hardhat": {
+      "phase1_mAP50": 0.9134,
+      "phase2_mAP50": 0.8897,
+      "delta_mAP50": -0.0237,
+      "phase1_recall": 0.8675,
+      "phase2_recall": 0.6782,
+      "delta_recall": -0.1893
+    },
+    "no_hardhat": {
+      "phase1_mAP50": 0.8668,
+      "phase2_mAP50": 0.8071,
+      "delta_mAP50": -0.0597,
+      "phase1_recall": 0.8113,
+      "phase2_recall": 0.741,
+      "delta_recall": -0.0703
+    }
+  },
+  "source_aware_fp_fn_audit": {
+    "tp_per_class": {
+      "person": 1243,
+      "industrial_vehicle": 13,
+      "hardhat": 2233,
+      "machinery": 12,
+      "no_hardhat": 459,
+      "no_safety_vest": 63,
+      "safety_vest": 607,
+      "forklift": 56,
+      "safety_boots": 175,
+      "safety_gloves": 270
+    },
+    "fp_per_class": {
+      "person": 381,
+      "machinery": 10,
+      "safety_vest": 80,
+      "hardhat": 409,
+      "no_safety_vest": 29,
+      "industrial_vehicle": 5,
+      "safety_gloves": 107,
+      "forklift": 8,
+      "no_hardhat": 119,
+      "safety_boots": 70
+    },
+    "fn_per_class": {
+      "person": 832,
+      "industrial_vehicle": 5,
+      "machinery": 8,
+      "hardhat": 271,
+      "no_hardhat": 70,
+      "safety_boots": 124,
+      "safety_gloves": 111,
+      "no_safety_vest": 32,
+      "forklift": 12,
+      "safety_vest": 32
+    },
+    "saved_correct_examples": 6,
+    "saved_incorrect_examples": 6
+  }
+}

@@ -1,0 +1,15 @@
+path: /home/kundhan/Documents/data_VisionAi/agni-vision-ai/runs/phase2_dataset
+train: train/images
+val: val/images
+test: test/images
+names:
+  0: person
+  1: hardhat
+  2: no_hardhat
+  3: safety_vest
+  4: no_safety_vest
+  5: safety_gloves
+  6: safety_boots
+  7: forklift
+  8: industrial_vehicle
+  9: machinery

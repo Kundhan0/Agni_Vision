@@ -1,0 +1,94 @@
+{
+  "temporal_activity_benchmark": {
+    "note": "Evaluated on structured synthetic temporal pose sequences (real video activity ground truth unavailable in corpus).",
+    "clips_evaluated": 11,
+    "macro_f1": 1.0,
+    "per_class_metrics": {
+      "bending": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "carrying_or_handling": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "entering_restricted_zone": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "possible_fall": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "sitting": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "standing": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "stationary_extended": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "walking": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "working_near_machinery": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "confusion_matrix": {
+      "walking": {
+        "walking": 2
+      },
+      "standing": {
+        "standing": 2
+      },
+      "sitting": {
+        "sitting": 1
+      },
+      "bending": {
+        "bending": 1
+      },
+      "possible_fall": {
+        "possible_fall": 1
+      },
+      "working_near_machinery": {
+        "working_near_machinery": 1
+      },
+      "entering_restricted_zone": {
+        "entering_restricted_zone": 1
+      },
+      "stationary_extended": {
+        "stationary_extended": 1
+      },
+      "carrying_or_handling": {
+        "carrying_or_handling": 1
+      }
+    }
+  },
+  "real_cctv_runtime_benchmark": {
+    "frames_processed": 60,
+    "avg_latency_ms": 29.73,
+    "avg_fps": 33.64,
+    "observed_activity_counts": {
+      "uncertain": 2,
+      "walking": 19,
+      "entering_restricted_zone": 11
+    },
+    "output_video": "/home/kundhan/Documents/data_VisionAi/agni-vision-ai/runs/phase4_cctv_activity.mp4"
+  }
+}

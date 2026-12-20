@@ -1,0 +1,66 @@
+# Agni Map — Phase 3 Tracking Configuration
+detector:
+  weights_path: "weights/phase2_best.pt"
+  fallback_weights_path: "weights/phase1_best.pt"
+  confidence_threshold: 0.30
+  iou_threshold: 0.45
+  imgsz: 640
+  device: "auto"  # auto | cuda:0 | cpu
+
+tracker:
+  algorithm: "bytetrack"  # bytetrack | botsort
+  bytetrack:
+    tracker_type: "bytetrack"
+    track_high_thresh: 0.30
+    track_low_thresh: 0.10
+    new_track_thresh: 0.30
+    track_buffer: 30
+    match_thresh: 0.80
+    fuse_score: true
+  botsort:
+    tracker_type: "botsort"
+    track_high_thresh: 0.30
+    track_low_thresh: 0.10
+    new_track_thresh: 0.30
+    track_buffer: 30
+    match_thresh: 0.80
+    fuse_score: true
+    gmc_method: "sparseOptFlow"
+    proximity_thresh: 0.50
+    appearance_thresh: 0.80
+    with_reid: false
+
+video:
+  target_inference_fps: 15
+  frame_skip: 1  # 1 = process every frame, 2 = every 2nd frame
+
+trajectory:
+  max_history: 60
+  stationary_speed_px_thresh: 2.5
+  stationary_duration_sec: 10.0
+  vehicle_movement_speed_px_thresh: 3.0
+
+track_lifecycle:
+  lost_grace_frames: 30
+  reappear_window_frames: 30
+  tracked_classes:
+    - person
+    - forklift
+    - industrial_vehicle
+    - machinery
+    - hardhat
+    - no_hardhat
+    - safety_vest
+    - no_safety_vest
+
+events:
+  cooldown_sec: 4.0
+
+zones:
+  - zone_id: "ZONE_MAIN_FLOOR"
+    camera_id: "CAM_001"
+    polygon:
+      - [0.10, 0.15]
+      - [0.90, 0.15]
+      - [0.90, 0.90]
+      - [0.10, 0.90]

@@ -1,0 +1,23 @@
+# Agni Map — Phase 5 Blueprint & Multi-Building/Floor Configuration
+buildings:
+  - building_id: "BLDG_A"
+    name: "Main Manufacturing Plant (Synthetic Sample)"
+    floors:
+      - floor_id: "BLDG_A_F1"
+        name: "Ground Floor — Assembly & Furnace"
+        level: 1
+        blueprint_path: "assets/sample_factory_blueprint.png"
+        width_meters: 60.0
+        height_meters: 40.0
+        coordinate_system: "blueprint_px"  # blueprint_px | meters
+        is_synthetic_sample: true
+        labels:
+          - label: "CNC_PRESS_01"
+            type: "machinery"
+            position_px: [220, 190]
+          - label: "HV_PANEL_MAIN"
+            type: "electrical"
+            position_px: [960, 450]
+          - label: "EXIT_EAST"
+            type: "emergency_exit"
+            position_px: [1040, 650]

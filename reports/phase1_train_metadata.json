@@ -1,0 +1,31 @@
+{
+  "environment_and_config": {
+    "python_version": "3.14.4",
+    "platform": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+    "pytorch_version": "2.16.0+cu132",
+    "cuda_version": "13.2",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "ultralytics_version": "8.4.249",
+    "model_architecture": "yolo11s",
+    "pretrained_weights": "yolo11s.pt",
+    "imgsz": 640,
+    "batch": 16,
+    "epochs": 20,
+    "patience": 6,
+    "optimizer": "auto",
+    "lr0": 0.01,
+    "lrf": 0.01,
+    "seed": 42,
+    "workers": 4,
+    "amp": true,
+    "deterministic": true
+  },
+  "weights_path": "/home/kundhan/Documents/data_VisionAi/agni-vision-ai/weights/phase1_best.pt",
+  "validation_metrics": {
+    "mAP50": 0.861653573710534,
+    "mAP50_95": 0.5518569756148506,
+    "precision": 0.8319936245272325,
+    "recall": 0.8145534358463826
+  }
+}

@@ -1,0 +1,33 @@
+# Agni Map — Object & PPE Detection Configuration
+detection:
+  weights_path: "model_weights/detection/best.pt"
+  fallback_pretrained: "yolo11n.pt"
+  confidence_threshold: 0.35
+  iou_threshold: 0.45
+  imgsz: 640
+  # Unified class names matching agni-vision-data/config/class_mapping.yaml
+  classes:
+    0: person
+    1: hardhat
+    2: no_hardhat
+    3: safety_vest
+    4: no_safety_vest
+    5: forklift
+    6: industrial_vehicle
+    7: machinery
+    8: electrical_panel
+    9: fire_extinguisher
+    10: safety_gloves
+    11: safety_boots
+    12: industrial_container
+    13: obstacle
+
+ppe:
+  weights_path: "model_weights/ppe/best.pt"
+  confidence_threshold: 0.35
+  iou_threshold: 0.45
+  imgsz: 640
+  worker_iou_match_threshold: 0.05
+  check_vest: true
+  check_gloves: false   # Only 18 samples in current training data; advisory disabled by default
+  check_boots: false    # 0 samples in current training data

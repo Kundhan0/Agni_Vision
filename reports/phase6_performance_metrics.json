@@ -1,0 +1,23 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "single_camera": {
+    "cameras": 1,
+    "connected_cameras": 1,
+    "avg_inference_latency_ms": 7.38,
+    "processing_fps_per_cam": 135.5,
+    "gpu_memory_mb": 47.0,
+    "cpu_utilization_pct": 5.0,
+    "ws_update_wait_ms": 17.95,
+    "annotated_video": "/home/kundhan/Documents/data_VisionAi/agni-vision-ai/storage/logs/phase6_annotated_verify.mp4"
+  },
+  "two_cameras_simultaneous": {
+    "cameras": 2,
+    "connected_cameras": 2,
+    "avg_inference_latency_ms": 5.15,
+    "processing_fps_per_cam": 194.01,
+    "gpu_memory_mb": 94.8,
+    "cpu_utilization_pct": 5.0,
+    "ws_update_wait_ms": 7.67,
+    "annotated_video": null
+  }
+}

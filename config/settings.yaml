@@ -1,0 +1,15 @@
+# Agni Map — Global Application Settings
+app:
+  name: "Agni Map — Industrial Vision AI"
+  version: "1.0.0"
+  advisory_only: true
+  cors_origins:
+    - "http://localhost:5173"
+    - "http://127.0.0.1:5173"
+
+runtime:
+  device: "cuda:0"  # falls back to cpu if CUDA unavailable
+  max_fps: 15
+  frame_buffer_size: 8
+  evidence_dir: "logs/evidence"
+  dataset_root: "../agni-vision-data"

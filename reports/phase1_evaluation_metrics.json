@@ -1,0 +1,86 @@
+{
+  "overall_test_metrics": {
+    "mAP50": 0.8173,
+    "mAP50_95": 0.5144,
+    "precision": 0.8259,
+    "recall": 0.7493
+  },
+  "per_class_metrics": {
+    "person": {
+      "precision": 0.7685,
+      "recall": 0.5184,
+      "f1": 0.6191,
+      "mAP50": 0.6281,
+      "mAP50_95": 0.3875
+    },
+    "forklift": {
+      "precision": 0.7804,
+      "recall": 0.8,
+      "f1": 0.7901,
+      "mAP50": 0.861,
+      "mAP50_95": 0.5959
+    },
+    "hardhat": {
+      "precision": 0.8996,
+      "recall": 0.8675,
+      "f1": 0.8833,
+      "mAP50": 0.9134,
+      "mAP50_95": 0.5229
+    },
+    "no_hardhat": {
+      "precision": 0.8553,
+      "recall": 0.8113,
+      "f1": 0.8327,
+      "mAP50": 0.8668,
+      "mAP50_95": 0.5513
+    }
+  },
+  "per_source_test_metrics": {
+    "coco_val2017_person": {
+      "mAP50": 0.6315,
+      "mAP50_95": 0.389,
+      "precision": 0.7333,
+      "recall": 0.5518
+    },
+    "hf_construction_safety": {
+      "mAP50": 0.4836,
+      "mAP50_95": 0.2526,
+      "precision": 0.9032,
+      "recall": 0.3983
+    },
+    "hf_forklift_detection": {
+      "mAP50": 0.8076,
+      "mAP50_95": 0.528,
+      "precision": 0.8356,
+      "recall": 0.7041
+    },
+    "hf_hard_hat_detection": {
+      "mAP50": 0.892,
+      "mAP50_95": 0.5394,
+      "precision": 0.8813,
+      "recall": 0.8413
+    }
+  },
+  "fp_fn_audit_at_conf_0.25_iou_0.5": {
+    "tp_per_class": {
+      "person": 955,
+      "hardhat": 1787,
+      "no_hardhat": 461,
+      "forklift": 62
+    },
+    "fp_per_class": {
+      "person": 340,
+      "no_hardhat": 98,
+      "forklift": 9,
+      "hardhat": 244
+    },
+    "fn_per_class": {
+      "person": 756,
+      "no_hardhat": 100,
+      "hardhat": 236,
+      "forklift": 13
+    },
+    "saved_correct_examples": 6,
+    "saved_incorrect_examples": 6
+  }
+}

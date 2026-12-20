@@ -1,0 +1,13 @@
+{
+  "restricted_zone_events_emitted_over_10_frames": 1,
+  "cooldown_dedup_suppressed_frames": 9,
+  "false_positives_on_normal_walking": 0,
+  "fall_machinery_crowding_events_detected": [
+    "POSSIBLE_FALL_DETECTED",
+    "UNUSUAL_ACTIVITY_PATTERN",
+    "WORKER_NEAR_ACTIVE_MACHINERY"
+  ],
+  "false_negatives_on_critical_scenarios": 0,
+  "event_detection_delay_frames": 0,
+  "total_stored_events": 4
+}

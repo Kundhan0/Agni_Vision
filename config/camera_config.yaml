@@ -1,0 +1,10 @@
+# Agni Map — Default Camera Configuration
+cameras:
+  - camera_id: "CAM01"
+    name: "Furnace Room — East"
+    zone: "FURNACE_ROOM"
+    source_type: "file"
+    source: ""
+    fps_limit: 12
+    enabled: false
+    reconnect_interval_sec: 5

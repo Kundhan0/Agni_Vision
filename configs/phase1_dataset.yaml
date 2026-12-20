@@ -1,0 +1,9 @@
+path: /home/kundhan/Documents/data_VisionAi/agni-vision-ai/runs/phase1_dataset
+train: train/images
+val: val/images
+test: test/images
+names:
+  0: person
+  1: forklift
+  2: hardhat
+  3: no_hardhat

@@ -1,0 +1,26 @@
+# Agni Map Phase 1 — Unified 4-Class Mapping
+# Source datasets use agni-vision-data's 14-class schema:
+#   0: person, 1: hardhat, 2: no_hardhat, 5: forklift
+# Unsupported classes (e.g., 6: industrial_vehicle, 10: safety_gloves) are excluded.
+
+target_classes:
+  0: person
+  1: forklift
+  2: hardhat
+  3: no_hardhat
+
+source_id_to_phase1_id:
+  0: 0   # person -> person
+  5: 1   # forklift -> forklift
+  1: 2   # hardhat -> hardhat
+  2: 3   # no_hardhat -> no_hardhat
+
+included_sources:
+  - task: detection
+    name: coco_val2017_person
+  - task: detection
+    name: hf_forklift_detection
+  - task: detection
+    name: hf_construction_safety
+  - task: ppe
+    name: hf_hard_hat_detection

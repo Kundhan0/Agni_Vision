@@ -1,0 +1,190 @@
+{
+  "real_cctv_video5_benchmark": {
+    "bytetrack": {
+      "frames": 120,
+      "avg_latency_ms": 11.26,
+      "avg_fps": 88.8,
+      "gpu_peak_mem_mb": 82.0,
+      "unique_track_ids": 3,
+      "events_emitted": 11,
+      "MOTA": "N/A (no GT track IDs in IndustrialDetectionStaticCameras)",
+      "output_video": "/home/kundhan/Documents/data_VisionAi/agni-vision-ai/runs/phase3_tracking/cctv_video5_bytetrack.mp4"
+    },
+    "botsort": {
+      "frames": 120,
+      "avg_latency_ms": 8.08,
+      "avg_fps": 123.81,
+      "gpu_peak_mem_mb": 117.9,
+      "unique_track_ids": 4,
+      "events_emitted": 12,
+      "MOTA": "N/A (no GT track IDs in IndustrialDetectionStaticCameras)",
+      "output_video": "/home/kundhan/Documents/data_VisionAi/agni-vision-ai/runs/phase3_tracking/cctv_video5_botsort.mp4"
+    }
+  },
+  "controlled_gt_scenario_benchmark": {
+    "bytetrack": {
+      "single_person": {
+        "MOTA": 1.0,
+        "IDF1": 1.0,
+        "HOTA": 1.0,
+        "IDSW": 0,
+        "FP": 0,
+        "FN": 0,
+        "continuity": 1.0,
+        "avg_fps": 51.77
+      },
+      "multi_person": {
+        "MOTA": 0.9333,
+        "IDF1": 0.9661,
+        "HOTA": 0.9667,
+        "IDSW": 0,
+        "FP": 1,
+        "FN": 3,
+        "continuity": 0.95,
+        "avg_fps": 172.38
+      },
+      "worker_occlusion": {
+        "MOTA": 1.0,
+        "IDF1": 1.0,
+        "HOTA": 1.0,
+        "IDSW": 0,
+        "FP": 0,
+        "FN": 0,
+        "continuity": 1.0,
+        "avg_fps": 167.37
+      },
+      "moving_vehicles": {
+        "MOTA": 0.3333,
+        "IDF1": 0.5,
+        "HOTA": 0.5774,
+        "IDSW": 0,
+        "FP": 0,
+        "FN": 60,
+        "continuity": 0.3333,
+        "avg_fps": 179.11
+      },
+      "stationary": {
+        "MOTA": 1.0,
+        "IDF1": 1.0,
+        "HOTA": 1.0,
+        "IDSW": 0,
+        "FP": 0,
+        "FN": 0,
+        "continuity": 1.0,
+        "avg_fps": 52.65
+      },
+      "crowded": {
+        "MOTA": 1.0,
+        "IDF1": 1.0,
+        "HOTA": 1.0,
+        "IDSW": 0,
+        "FP": 0,
+        "FN": 0,
+        "continuity": 1.0,
+        "avg_fps": 140.76
+      },
+      "camera_movement": {
+        "MOTA": 0.3833,
+        "IDF1": 0.6263,
+        "HOTA": 0.6752,
+        "IDSW": 0,
+        "FP": 8,
+        "FN": 29,
+        "continuity": 0.5167,
+        "avg_fps": 171.3
+      },
+      "low_light": {
+        "MOTA": 1.0,
+        "IDF1": 1.0,
+        "HOTA": 1.0,
+        "IDSW": 0,
+        "FP": 0,
+        "FN": 0,
+        "continuity": 1.0,
+        "avg_fps": 173.08
+      }
+    },
+    "botsort": {
+      "single_person": {
+        "MOTA": 1.0,
+        "IDF1": 1.0,
+        "HOTA": 1.0,
+        "IDSW": 0,
+        "FP": 0,
+        "FN": 0,
+        "continuity": 1.0,
+        "avg_fps": 36.02
+      },
+      "multi_person": {
+        "MOTA": 0.9167,
+        "IDF1": 0.8793,
+        "HOTA": 0.922,
+        "IDSW": 1,
+        "FP": 0,
+        "FN": 4,
+        "continuity": 0.9333,
+        "avg_fps": 103.89
+      },
+      "worker_occlusion": {
+        "MOTA": 1.0,
+        "IDF1": 1.0,
+        "HOTA": 1.0,
+        "IDSW": 0,
+        "FP": 0,
+        "FN": 0,
+        "continuity": 1.0,
+        "avg_fps": 94.8
+      },
+      "moving_vehicles": {
+        "MOTA": 0.3333,
+        "IDF1": 0.5,
+        "HOTA": 0.5774,
+        "IDSW": 0,
+        "FP": 0,
+        "FN": 60,
+        "continuity": 0.3333,
+        "avg_fps": 112.95
+      },
+      "stationary": {
+        "MOTA": 1.0,
+        "IDF1": 1.0,
+        "HOTA": 1.0,
+        "IDSW": 0,
+        "FP": 0,
+        "FN": 0,
+        "continuity": 1.0,
+        "avg_fps": 131.55
+      },
+      "crowded": {
+        "MOTA": 1.0,
+        "IDF1": 1.0,
+        "HOTA": 1.0,
+        "IDSW": 0,
+        "FP": 0,
+        "FN": 0,
+        "continuity": 1.0,
+        "avg_fps": 105.63
+      },
+      "camera_movement": {
+        "MOTA": 0.4667,
+        "IDF1": 0.6596,
+        "HOTA": 0.7015,
+        "IDSW": 0,
+        "FP": 3,
+        "FN": 29,
+        "continuity": 0.5167,
+        "avg_fps": 112.9
+      },
+      "low_light": {
+        "MOTA": 1.0,
+        "IDF1": 1.0,
+        "HOTA": 1.0,
+        "IDSW": 0,
+        "FP": 0,
+        "FN": 0,
+        "continuity": 1.0,
+        "avg_fps": 74.49
+      }
+    }
+  }
+}

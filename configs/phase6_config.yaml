@@ -1,0 +1,39 @@
+# Agni Map — Phase 6 Unified Vision AI Configuration
+server:
+  host: "0.0.0.0"
+  port: 8026
+  cors_origins:
+    - "http://localhost:5176"
+    - "http://127.0.0.1:5176"
+
+models:
+  primary_detector_weights: "weights/phase2_best.pt"
+  fallback_detector_weights: "weights/phase1_best.pt"
+  pose_weights: "model_weights/pose/yolo11n-pose.pt"
+  device: "auto"  # auto | cuda:0 | cpu
+  confidence_threshold: 0.30
+  iou_threshold: 0.45
+  imgsz: 640
+
+pipeline:
+  tracker_algorithm: "bytetrack"  # bytetrack | botsort
+  default_fps_limit: 12
+  frame_skip: 1
+  pose_interval: 2        # Run pose estimation every Nth processed frame per camera
+  spatial_interval: 1     # Run blueprint coordinate mapping every Nth processed frame
+  reconnect_interval_sec: 4.0
+
+storage:
+  evidence_dir: "storage/evidence"
+  snapshots_dir: "storage/snapshots"
+  logs_dir: "storage/logs"
+  max_evidence_files: 500
+  evidence_retention_hours: 72
+
+configs_refs:
+  tracking_config: "tracking/config.yaml"
+  activity_config: "configs/phase4_activity_config.yaml"
+  zones_config: "configs/phase4_zones_config.yaml"
+  blueprint_config: "configs/phase5_blueprint_config.yaml"
+  calibration_config: "configs/phase5_camera_calibration.yaml"
+  spatial_zones_config: "configs/phase5_spatial_zones.yaml"

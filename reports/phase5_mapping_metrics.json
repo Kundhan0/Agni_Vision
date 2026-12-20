@@ -1,0 +1,18 @@
+{
+  "note": "Evaluated on synthetic sample blueprint reference points (real factory floor ground truth unavailable).",
+  "avg_mapping_latency_ms": 0.0188,
+  "per_camera": {
+    "CAM_001": {
+      "mean_error_px": 3.3108,
+      "max_error_px": 7.56,
+      "mean_error_meters": 0.1655,
+      "jitter_stability_1px_shift_px": 1.861
+    },
+    "CAM_002": {
+      "mean_error_px": 6.1692,
+      "max_error_px": 13.39,
+      "mean_error_meters": 0.3085,
+      "jitter_stability_1px_shift_px": 1.902
+    }
+  }
+}

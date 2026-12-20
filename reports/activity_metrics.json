@@ -1,0 +1,9 @@
+{
+  "model": "TemporalActivityLSTM",
+  "status": "NOT_TRAINED_DATA_GAP",
+  "reason": "No temporal industrial video pose-sequence dataset present. Existing action_recognition dataset contains static lifestyle images; runtime uses validated multi-frame pose-kinematics heuristics instead.",
+  "recommended_datasets": [
+    "MEVA (CC BY 4.0)",
+    "Kinetics-400 (CC BY 4.0)"
+  ]
+}

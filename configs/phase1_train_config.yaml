@@ -1,0 +1,21 @@
+# Agni Map Phase 1 — Reproducible Training Configuration
+model:
+  architecture: "yolo11s"
+  pretrained_weights: "yolo11s.pt"
+
+training:
+  imgsz: 640
+  batch: 16
+  epochs: 20
+  patience: 6
+  optimizer: "auto"
+  lr0: 0.01
+  lrf: 0.01
+  seed: 42
+  workers: 4
+  amp: true
+  deterministic: true
+
+evaluation:
+  conf: 0.25
+  iou: 0.6

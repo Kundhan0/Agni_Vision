@@ -1,0 +1,76 @@
+{
+  "target_classes": {
+    "0": "person",
+    "1": "hardhat",
+    "2": "no_hardhat",
+    "3": "safety_vest",
+    "4": "no_safety_vest",
+    "5": "safety_gloves",
+    "6": "safety_boots",
+    "7": "forklift",
+    "8": "industrial_vehicle",
+    "9": "machinery"
+  },
+  "total_clean_images": 15189,
+  "split_counts": {
+    "train": 10602,
+    "val": 2303,
+    "test": 2284
+  },
+  "per_source_splits": {
+    "coco_val2017_person": {
+      "train": 1885,
+      "val": 403,
+      "test": 405
+    },
+    "hf_construction_safety": {
+      "train": 230,
+      "val": 49,
+      "test": 51
+    },
+    "hf_forklift_detection": {
+      "train": 294,
+      "val": 63,
+      "test": 63
+    },
+    "hf_hard_hat_detection": {
+      "train": 3918,
+      "val": 839,
+      "test": 841
+    },
+    "hf_industrial_static_cameras": {
+      "train": 194,
+      "val": 75,
+      "test": 48
+    },
+    "hf_ppe_detection_51ddhesh": {
+      "train": 3479,
+      "val": 745,
+      "test": 747
+    },
+    "libreyolo_construction_safety": {
+      "train": 602,
+      "val": 129,
+      "test": 129
+    }
+  },
+  "kept_boxes": {
+    "person": 13885,
+    "hardhat": 17028,
+    "industrial_vehicle": 181,
+    "machinery": 110,
+    "no_hardhat": 3557,
+    "no_safety_vest": 671,
+    "safety_boots": 1910,
+    "safety_vest": 4412,
+    "safety_gloves": 2490,
+    "forklift": 458
+  },
+  "duplicates_removed": 1654,
+  "corrupt_images": 0,
+  "cross_split_phash_leaks": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  }
+}

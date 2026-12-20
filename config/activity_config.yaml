@@ -1,0 +1,12 @@
+# Agni Map — Human Activity & Pose Configuration
+activity:
+  pose_weights_path: "model_weights/pose/yolo11n-pose.pt"
+  temporal_window_frames: 12
+  min_frames_for_decision: 6
+  confidence_threshold: 0.60
+  stationary_alert_seconds: 120.0
+  fall_aspect_ratio_thresh: 1.35
+  fall_vertical_drop_thresh_px: 35.0
+  bending_torso_angle_deg: 40.0
+  # Note: LSTM/Temporal classifier is experimental until video action dataset (MEVA/Kinetics-400) is trained.
+  use_experimental_temporal_classifier: false

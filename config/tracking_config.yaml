@@ -1,0 +1,13 @@
+# Agni Map — Multi-Object Tracking Configuration
+tracking:
+  algorithm: "bytetrack"  # bytetrack | botsort
+  tracker_config: "bytetrack.yaml"
+  track_high_thresh: 0.5
+  track_low_thresh: 0.1
+  new_track_thresh: 0.6
+  track_buffer: 30
+  match_thresh: 0.8
+  trail_length: 30
+  lost_timeout_frames: 30
+  movement_speed_thresh_px: 3.5
+  running_speed_thresh_px: 18.0

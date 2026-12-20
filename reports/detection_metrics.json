@@ -1,0 +1,16 @@
+{
+  "model_base": "yolo11n.pt",
+  "status": "fine-tuned",
+  "epochs": 15,
+  "split_counts": {
+    "train": 2268,
+    "val": 486,
+    "test": 487
+  },
+  "test_metrics": {
+    "mAP50": 0.5139744805327335,
+    "mAP50_95": 0.3266089896470288,
+    "precision": 0.4985074168526424,
+    "recall": 0.5028558539214325
+  }
+}

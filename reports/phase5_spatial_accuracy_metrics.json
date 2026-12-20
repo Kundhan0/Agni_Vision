@@ -1,0 +1,10 @@
+{
+  "zone_classification_accuracy": 1.0,
+  "zone_probes_correct": 7,
+  "zone_probes_total": 7,
+  "cameras_observing_furnace_point": [
+    "CAM_002"
+  ],
+  "uncertain_cross_camera_overlaps_detected": 1,
+  "spatial_events_generated": []
+}

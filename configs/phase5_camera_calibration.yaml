@@ -1,0 +1,46 @@
+# Agni Map — Phase 5 Camera Calibration Configuration
+# Each camera specifies physical placement + >= 4 corresponding image/blueprint calibration points.
+# Image points are in normalized [0..1] OR pixel space depending on image_point_mode.
+cameras:
+  - camera_id: "CAM_001"
+    floor_id: "BLDG_A_F1"
+    position_px: [780, 340]
+    height_meters: 4.5
+    viewing_direction_deg: 215.0
+    fov_deg: 78.0
+    image_size: [640, 480]
+    image_point_mode: "pixels"
+    # Corresponding image (u,v) -> blueprint (X,Y) ground-plane reference points
+    image_points:
+      - [100, 140]
+      - [540, 140]
+      - [580, 440]
+      - [60, 440]
+      - [320, 290]
+    blueprint_points:
+      - [120, 120]
+      - [720, 120]
+      - [740, 520]
+      - [100, 520]
+      - [420, 320]
+
+  - camera_id: "CAM_002"
+    floor_id: "BLDG_A_F1"
+    position_px: [1120, 100]
+    height_meters: 4.2
+    viewing_direction_deg: 145.0
+    fov_deg: 75.0
+    image_size: [640, 480]
+    image_point_mode: "pixels"
+    image_points:
+      - [120, 150]
+      - [520, 150]
+      - [560, 430]
+      - [80, 430]
+      - [320, 290]
+    blueprint_points:
+      - [620, 100]
+      - [1120, 100]
+      - [1120, 520]
+      - [620, 520]
+      - [870, 310]
