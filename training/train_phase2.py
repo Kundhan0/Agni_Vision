@@ -35,6 +35,7 @@ DATASET_YAML = BASE_DIR / "configs" / "phase2_dataset.yaml"
 WEIGHTS_DIR = BASE_DIR / "weights"
 REPORTS_DIR = BASE_DIR / "reports"
 LOG_PATH = BASE_DIR / "logs" / "train_phase2.log"
+LOG_PATH.parent.mkdir(parents=True, exist_ok=True)
 
 logging.basicConfig(
     level=logging.INFO,

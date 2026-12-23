@@ -1,5 +1,6 @@
 """Shared model/spatial resource manager and evidence storage retention."""
 
+import os
 from pathlib import Path
 import threading
 import torch
@@ -43,9 +44,10 @@ class ResourceManager:
         primary_w = base_dir / mcfg["primary_detector_weights"]
         fallback_w = base_dir / mcfg["fallback_detector_weights"]
         self.detector_weights = str(primary_w if primary_w.exists() else fallback_w)
+        requested_device = os.getenv("AGNI_DEVICE", "").strip() or mcfg.get("device", "auto")
         self.device = (
             "cuda:0" if torch.cuda.is_available() else "cpu"
-        ) if mcfg.get("device", "auto") == "auto" else mcfg["device"]
+        ) if requested_device == "auto" else requested_device
 
         # Shared stateless pose estimator (thread-safe read-only predict lock)
         self.pose_lock = threading.Lock()

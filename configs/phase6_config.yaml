@@ -1,7 +1,7 @@
 # Agni Map — Phase 6 Unified Vision AI Configuration
 server:
   host: "0.0.0.0"
-  port: 8026
+  port: 8003
   cors_origins:
     - "http://localhost:5176"
     - "http://127.0.0.1:5176"

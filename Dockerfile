@@ -26,6 +26,6 @@ COPY weights/phase1_best.pt weights/phase2_best.pt weights/
 COPY model_weights/pose/yolo11n-pose.pt model_weights/pose/
 
 ENV PYTHONPATH=/app
-EXPOSE 8026
+EXPOSE 8003
 
-CMD ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8026"]
+CMD ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8003"]

@@ -18,7 +18,8 @@ def test_credential_redaction_and_invalid_frames():
 
 def test_phase6_full_api_and_websocket():
     base = Path(__file__).resolve().parent.parent
-    sample_vid = str(base / "runs" / "phase3_tracking" / "real_cctv_video5.mp4")
+    sample_vid_path = base / "runs" / "phase3_tracking" / "real_cctv_video5.mp4"
+    use_file_source = sample_vid_path.exists()
 
     with TestClient(app) as client:
         assert client.get("/api/v1/health").status_code == 200
@@ -41,13 +42,16 @@ def test_phase6_full_api_and_websocket():
             "camera_id": "CAM_001",
             "name": "CCTV 01",
             "zone": "FURNACE_ROOM",
-            "source_type": "file",
-            "source": sample_vid,
+            "source_type": "file" if use_file_source else "synthetic",
+            "source": str(sample_vid_path) if use_file_source else "synth_cam_01",
             "fps_limit": 15,
             "tracker_algorithm": "bytetrack",
         })
         assert r_c1.status_code == 200
-        assert r_c1.json()["camera"]["source_masked"].startswith("local:")
+        if use_file_source:
+            assert r_c1.json()["camera"]["source_masked"].startswith("local:")
+        else:
+            assert r_c1.json()["camera"]["source_masked"]
 
         r_c2 = client.post("/api/v1/cameras/connect", json={
             "camera_id": "CAM_002",
@@ -71,12 +75,18 @@ def test_phase6_full_api_and_websocket():
         assert r_bad.status_code == 200
         assert "secretpw" not in r_bad.json()["camera"]["source_masked"]
 
-        # Wait briefly for workers to process frames
-        time.sleep(1.5)
+        # Poll up to 8s for workers to flush at least one snapshot frame
+        snap_status = 404
+        deadline = time.time() + 8.0
+        while time.time() < deadline:
+            snap_status = client.get("/api/v1/cameras/CAM_001/snapshot").status_code
+            if snap_status == 200:
+                break
+            time.sleep(0.25)
 
         assert len(client.get("/api/v1/cameras").json()["cameras"]) == 3
         assert client.get("/api/v1/cameras/CAM_001/status").status_code == 200
-        assert client.get("/api/v1/cameras/CAM_001/snapshot").status_code == 200
+        assert snap_status == 200
         assert client.get("/api/v1/cameras/CAM_001/detections").status_code == 200
         assert client.get("/api/v1/cameras/CAM_001/tracks").status_code == 200
         assert client.get("/api/v1/cameras/CAM_001/activities").status_code == 200

@@ -1,4 +1,4 @@
-path: /home/kundhan/Documents/data_VisionAi/agni-vision-ai/runs/phase2_dataset
+path: runs/phase2_dataset
 train: train/images
 val: val/images
 test: test/images

@@ -3,6 +3,7 @@
 import asyncio
 from contextlib import asynccontextmanager
 import logging
+import os
 from pathlib import Path
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
@@ -16,8 +17,9 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 def create_app(config_path: Path | None = None) -> FastAPI:
     resources = ResourceManager(base_dir=BASE_DIR, config_path=config_path)
+    log_level_name = os.getenv("AGNI_LOG_LEVEL", "INFO").upper()
     logging.basicConfig(
-        level=logging.INFO,
+        level=getattr(logging, log_level_name, logging.INFO),
         format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
         handlers=[
             logging.FileHandler(resources.logs_dir / "phase6_api.log"),
@@ -36,9 +38,15 @@ def create_app(config_path: Path | None = None) -> FastAPI:
         version="6.0.0",
         lifespan=lifespan,
     )
+    env_cors = os.getenv("AGNI_CORS_ORIGINS", "").strip()
+    cors_origins = (
+        [o.strip() for o in env_cors.split(",") if o.strip()]
+        if env_cors
+        else resources.cfg.get("server", {}).get("cors_origins", ["*"])
+    )
     app.add_middleware(
         CORSMiddleware,
-        allow_origins=resources.cfg.get("server", {}).get("cors_origins", ["*"]),
+        allow_origins=cors_origins,
         allow_credentials=True,
         allow_methods=["*"],
         allow_headers=["*"],
